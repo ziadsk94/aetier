@@ -12,7 +12,7 @@ const nextConfig = {
   trailingSlash: true,
   
   // Optimize for Cloudflare Pages
-  assetPrefix: process.env.NODE_ENV === 'production' ? 'https://aetier.com' : '',
+  // assetPrefix: process.env.NODE_ENV === 'production' ? 'https://aetier.com' : '',
   
   // Enable compression
   compress: true,
